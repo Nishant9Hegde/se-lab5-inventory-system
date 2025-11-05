@@ -3,17 +3,17 @@
 
 # Lab 5: Static Code Analysis
 
-## 🎯 Objective
+##  Objective
 
 [cite_start]This project demonstrates the use of static analysis tools to enhance Python code quality, security, and style[cite: 7]. [cite_start]The goal is to identify and fix common programming issues in a provided `inventory_system.py` file[cite: 8, 36].
 
-## 🛠️ Tools Used
+##  Tools Used
 
 * [cite_start]**Pylint**: A "strict code reviewer" used to check for code quality, logical errors, and poor practices[cite: 29, 30].
 * [cite_start]**Bandit**: An "app's security guard" used to identify common security vulnerabilities in Python code[cite: 33].
 * [cite_start]**Flake8**: A "grammar checker" that enforces PEP 8 style guidelines, checking for formatting, whitespace, and syntax issues[cite: 31, 32].
 
-## ⚙️ Process
+##  Process
 
 1.  [cite_start]**Setup**: A GitHub Codespace was initialized, and the required tools (`pylint`, `bandit`, `flake8`) were installed using pip[cite: 43, 58].
 2.  **Analysis**: Each tool was run against the `inventory_system.py` file, and the results were saved to report files:
@@ -24,7 +24,7 @@
 4.  [cite_start]**Fixing**: At least four major issues were documented and fixed in the source code[cite: 39, 77].
 5.  [cite_start]**Reflection**: A `reflection.md` file was created to answer questions about the process and learnings[cite: 89, 90].
 
-## 📋 Identified Issues Table
+##  Identified Issues Table
 
 [cite_start]The following table documents the primary issues identified and the approach taken to fix them[cite: 40].
 
@@ -36,7 +36,7 @@
 | **No `with` for File I/O** | Bug / Resource | 26, 32 | [cite_start]The `loadData` and `saveData` functions open files but don't use a `with` statement[cite: 2]. If an error occurs, the file may not be closed properly. | Refactor both functions to use a `with open(...) as f:` block to automatically manage file resources. |
 | **Unused Import** | Cleanliness | 2 | [cite_start]The `logging` module is imported but never used in the code[cite: 3, 4]. | Remove the line `import logging`. |
 
-## 📂 Files in This Repository
+##  Files in This Repository
 
 * `inventory_system.py`: The original Python file with known issues. (This would be updated to the "cleaned" version).
 * `pylint_report.txt`: The full analysis report from Pylint.
